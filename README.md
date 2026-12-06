@@ -1,0 +1,93 @@
+<div align="center">
+
+# PulseFit — MERN Stack Fitness Tracker
+
+**Track every workout, meal, body measurement, and milestone in one clean, secure full-stack web application.**
+
+[Features](#-features) • [Quick Start](#-quick-start) • [Architecture](#-architecture) • [User Guide](docs/USER_GUIDE.md) • [Developer Docs](docs/DEVELOPER_DOCS.md)
+
+</div>
+
+---
+
+## ⚡ Overview
+
+**PulseFit** is a clean, beginner-friendly **MERN Stack** (MongoDB, Express.js, React, Node.js) Fitness Tracker built to satisfy every Functional and Non-Functional requirement of the Aptech eProject specification — without unnecessary libraries or bloated boilerplate.
+
+### Design & UI Inspiration
+- **[ReactBits](https://reactbits.dev)**: Lightweight React + CSS motion components (`BlurText`, `CountUp`, `SpotlightCard`, `AnimatedList`) with crisp light-mode elevation and violet accents.
+- **[MotionSites](https://motionsites.ai/)**: Clean grid backdrop, pill-segmented filter bars, and spacious 3-column visual bento cards with custom-generated halal lifestyle & nutrition imagery.
+- **[Unsloth](https://github.com/unslothai/unsloth)**: Crisp **Mint Light** studio aesthetic (`#f4faf7` / `#ffffff`), vibrant emerald accents (`#059669`), clean sidebar workspace shell, top daily calorie goal progress meter, and structured documentation layout. *(Note: Unsloth itself is an AI fine-tuning tool, so only its UI/theme & documentation clarity were used — no unrelated AI/Python dependencies were added.)*
+
+---
+
+## ⭐ Features
+
+| Module | What You Can Do |
+| --- | --- |
+| **Authentication & Security** | Register with unique username & email, bcrypt password hashing, JWT login, protected routes, strict per-user ownership authorization, password updates, and GDPR consent/data export |
+| **Workout Tracking** | Create, edit, and delete workout routines with exercises, sets, reps, weights, categories (`strength`, `cardio`, `hiit`, `flexibility`, `sports`), and tags |
+| **Nutrition Tracking** | Log breakfast, lunch, dinner, and snacks with calories and macros (protein, carbs, fat) plus a live daily calorie budget meter |
+| **Progress Tracking** | Record body weight, body fat %, chest/waist/arms measurements, 5K run times, and strength lifting PRs with trend charts |
+| **Dashboard & Analytics** | Personalized KPI cards, recent workouts, today's macro donut chart, lifting progression, 7-day workout frequency, and calorie trends |
+| **Search & Community** | Search workouts, nutrition entries, and public user profiles with follow/unfollow (respecting privacy settings) |
+| **Alerts & Notifications** | Schedule custom workout, meal, and goal reminders + receive automated milestone and follower activity notifications |
+| **Reports & Export** | Date-filtered fitness & nutrition reports with 1-click **CSV** downloads and print-ready **PDF** export |
+| **Settings & Support** | Dark Obsidian / Light Mint theme toggle, Metric (`kg`/`cm`) ↔ Imperial (`lbs`/`in`) switching, notification controls, built-in FAQs, and support ticket system |
+
+---
+
+## 🚀 Quick Start
+
+### Prerequisites
+- **Node.js** v18+ (tested on v24)
+- **MongoDB** (Local MongoDB Community Server OR MongoDB Atlas URI in `server/.env`).  
+  *If no external MongoDB server is running locally, `server/config/db.js` automatically starts a real embedded local MongoDB instance storing data inside `server/data/mongo` so the app runs out of the box!*
+
+### 1. Start the Backend API (`server/`)
+```bash
+cd server
+npm install
+npm start
+```
+The Express + MongoDB server runs on **`http://localhost:5000`**.
+
+### 2. Start the React Frontend (`client/`)
+Open a second terminal:
+```bash
+cd client
+npm install
+npm run dev
+```
+Open **`http://localhost:5173`** in your browser!
+
+### 3. Run Automated API & Authorization Tests
+```bash
+cd server
+npm test
+```
+
+---
+
+## 📁 Architecture
+
+```text
+fitness-tracker-mern/
+├── server/                 # Node.js + Express + Mongoose REST API
+│   ├── config/db.js        # MongoDB connection (+ automatic embedded fallback)
+│   ├── middleware/         # JWT protect(), ensureOwner() authorization, request logger
+│   ├── models/             # User, Workout, Nutrition, Progress, Reminder, Notification, SupportTicket
+│   ├── routes/             # 9 clean Express route modules
+│   ├── test/api.test.js    # Integration tests (Auth, Authorization isolation, CRUD)
+│   └── server.js           # Express app entry point
+├── client/                 # React + Vite SPA
+│   └── src/
+│       ├── components/ui/  # BlurText, CountUp, SpotlightCard, AnimatedList
+│       ├── components/charts/ # Responsive SVG LineChart, BarChart, DonutChart
+│       ├── context/        # AuthContext (JWT session + Theme + Units)
+│       ├── pages/          # 14 clean, readable pages
+│       └── utils/          # api.js, units.js, exportUtils.js
+└── docs/
+    ├── USER_GUIDE.md
+    └── DEVELOPER_DOCS.md
+```
