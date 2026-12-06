@@ -4,9 +4,30 @@
 
 **Track every workout, meal, body measurement, and milestone in one clean, secure full-stack web application.**
 
-[Features](#-features) • [Quick Start](#-quick-start) • [Architecture](#-architecture) • [User Guide](docs/USER_GUIDE.md) • [Developer Docs](docs/DEVELOPER_DOCS.md)
+[Features](#-features) • [Team](#-project-team) • [Quick Start](#-quick-start) • [Documentation](#-documentation--demo-video) • [Architecture](#-architecture)
 
 </div>
+
+---
+
+## 👥 Project Team (Aptech eProject)
+
+| Serial No. | Enrollment No. | Student Name | Primary Role |
+| :---: | --- | --- | --- |
+| 01 | `Student1584089` | **ALIA AZAM** | Backend REST API, MongoDB Models & JWT Auth |
+| 02 | `Student1566621` | **EMAN SHAFEE AWAN** | React 18 Frontend, Light 3D UI & Mobile Responsiveness |
+| 03 | `Student1572653` | **SANJANA** | Dashboard, Custom SVG Analytics Charts & CSV/PDF Reports |
+| 04 | `Student1569917` | **ZAHABIA HAFEEZ** | QA Testing, User & Developer Documentation, Demo Video |
+
+---
+
+## 📚 Documentation & Demo Video
+
+- **Complete Visual eProject Report (PDF):** [`docs/PulseFit_eProject_Documentation.pdf`](docs/PulseFit_eProject_Documentation.pdf)
+- **Editable Word Documentation (DOCX):** [`docs/PulseFit_eProject_Documentation.docx`](docs/PulseFit_eProject_Documentation.docx)
+- **Complete Narrated Walkthrough Video (MP4):** [`docs/PulseFit_Complete.mp4`](docs/PulseFit_Complete.mp4)
+- **User Guide (Markdown):** [`docs/USER_GUIDE.md`](docs/USER_GUIDE.md)
+- **Developer Documentation (Markdown):** [`docs/DEVELOPER_DOCS.md`](docs/DEVELOPER_DOCS.md)
 
 ---
 
@@ -28,12 +49,12 @@
 | **Authentication & Security** | Register with unique username & email, bcrypt password hashing, JWT login, protected routes, strict per-user ownership authorization, password updates, and GDPR consent/data export |
 | **Workout Tracking** | Create, edit, and delete workout routines with exercises, sets, reps, weights, categories (`strength`, `cardio`, `hiit`, `flexibility`, `sports`), and tags |
 | **Nutrition Tracking** | Log breakfast, lunch, dinner, and snacks with calories and macros (protein, carbs, fat) plus a live daily calorie budget meter |
-| **Progress Tracking** | Record body weight, body fat %, chest/waist/arms measurements, 5K run times, and strength lifting PRs with trend charts |
-| **Dashboard & Analytics** | Personalized KPI cards, recent workouts, today's macro donut chart, lifting progression, 7-day workout frequency, and calorie trends |
+| **Progress Tracking** | Full CRUD (create, edit, delete) for body weight, body fat %, chest/waist/arms measurements, 5K run times, and strength lifting PRs with interactive trend charts |
+| **Dashboard & Analytics** | Personalized 3D KPI cards, recent workouts, today's macro donut chart, lifting progression, 7-day workout frequency, and calorie trends |
 | **Search & Community** | Search workouts, nutrition entries, and public user profiles with follow/unfollow (respecting privacy settings) |
-| **Alerts & Notifications** | Schedule custom workout, meal, and goal reminders + receive automated milestone and follower activity notifications |
+| **Alerts & Notifications** | Schedule custom workout, meal, and goal reminders (with live in-app due alert banners) + automated milestone and follower notifications |
 | **Reports & Export** | Date-filtered fitness & nutrition reports with 1-click **CSV** downloads and print-ready **PDF** export |
-| **Settings & Support** | Dark Obsidian / Light Mint theme toggle, Metric (`kg`/`cm`) ↔ Imperial (`lbs`/`in`) switching, notification controls, built-in FAQs, and support ticket system |
+| **Settings, Mobile & Support** | Mint Light / Pure Studio White themes, Metric (`kg`/`cm`) ↔ Imperial (`lbs`/`in`) live conversion, 100% mobile responsive (verified `0px` overflow across 375px/768px/1440px), FAQs & support tickets |
 
 ---
 
