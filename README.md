@@ -10,7 +10,9 @@
 
 ---
 
-## 👥 Project Team (Aptech eProject)
+## 👥 Project Team (Aptech eProject — Batch `2404E`)
+
+**Faculty Supervisor:** Abdul Jabbar
 
 | Serial No. | Enrollment No. | Student Name | Primary Role |
 | :---: | --- | --- | --- |

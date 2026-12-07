@@ -1,5 +1,6 @@
 # PulseFit User Guide
 
+> **Faculty Supervisor:** Abdul Jabbar • **Batch:** `2404E`  
 > **Aptech eProject Team:** Alia Azam (`Student1584089`) • Eman Shafee Awan (`Student1566621`) • Sanjana (`Student1572653`) • Zahabia Hafeez (`Student1569917`)  
 > **Visual Reports:** See [PulseFit_eProject_Documentation.pdf](./PulseFit_eProject_Documentation.pdf) and editable [PulseFit_eProject_Documentation.docx](./PulseFit_eProject_Documentation.docx) for full illustrated documentation with live screenshots.
 
