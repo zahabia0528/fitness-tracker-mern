@@ -23,15 +23,12 @@ async function connectDB() {
   const dbPath = path.join(__dirname, '..', 'data', 'mongo');
   fs.mkdirSync(dbPath, { recursive: true });
 
-  const options =
-    process.env.NODE_ENV === 'test'
-      ? { instance: { launchTimeout: 30000 } }
-      : { instance: { dbPath, storageEngine: 'wiredTiger', launchTimeout: 30000 } };
+  const options = { instance: { dbPath, storageEngine: 'wiredTiger', launchTimeout: 30000 } };
 
   memoryServer = await MongoMemoryServer.create(options);
   const embeddedUri = memoryServer.getUri('fitness_tracker');
   await mongoose.connect(embeddedUri);
-  console.log(`Embedded MongoDB connected (${process.env.NODE_ENV === 'test' ? 'in-memory' : dbPath})`);
+  console.log(`Embedded MongoDB connected (${dbPath})`);
 }
 
 async function closeDB() {

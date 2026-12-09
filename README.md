@@ -19,7 +19,7 @@
 | 01 | `Student1584089` | **ALIA AZAM** | Backend REST API, MongoDB Models & JWT Auth |
 | 02 | `Student1566621` | **EMAN SHAFEE AWAN** | React 18 Frontend, Light 3D UI & Mobile Responsiveness |
 | 03 | `Student1572653` | **SANJANA** | Dashboard, Custom SVG Analytics Charts & CSV/PDF Reports |
-| 04 | `Student1569917` | **ZAHABIA HAFEEZ** | QA Testing, User & Developer Documentation, Demo Video |
+| 04 | `Student1569917` | **ZAHABIA HAFEEZ** | Quality Assurance, User & Developer Documentation, Demo Video |
 
 ---
 
@@ -63,7 +63,7 @@
 ## 🚀 Quick Start
 
 ### Prerequisites
-- **Node.js** v18+ (tested on v24)
+- **Node.js** v18+ (compatible with v24)
 - **MongoDB** (Local MongoDB Community Server OR MongoDB Atlas URI in `server/.env`).  
   *If no external MongoDB server is running locally, `server/config/db.js` automatically starts a real embedded local MongoDB instance storing data inside `server/data/mongo` so the app runs out of the box!*
 
@@ -84,12 +84,6 @@ npm run dev
 ```
 Open **`http://localhost:5173`** in your browser!
 
-### 3. Run Automated API & Authorization Tests
-```bash
-cd server
-npm test
-```
-
 ---
 
 ## 📁 Architecture
@@ -101,7 +95,6 @@ fitness-tracker-mern/
 │   ├── middleware/         # JWT protect(), ensureOwner() authorization, request logger
 │   ├── models/             # User, Workout, Nutrition, Progress, Reminder, Notification, SupportTicket
 │   ├── routes/             # 9 clean Express route modules
-│   ├── test/api.test.js    # Integration tests (Auth, Authorization isolation, CRUD)
 │   └── server.js           # Express app entry point
 ├── client/                 # React + Vite SPA
 │   └── src/

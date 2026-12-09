@@ -48,10 +48,10 @@
 3. **Resource Isolation**: Every list query scopes to `{ user: req.user._id }`, and every single-record `GET`/`PUT`/`DELETE` calls `ensureOwner(doc.user, req.user._id, res)`, returning `403 Forbidden` on cross-user access attempts.
 4. **Monitoring**: `server/middleware/logger.js` logs HTTP method, route, status code, and latency in milliseconds for performance tracking.
 
-## Testing
-Run the automated Node integration suite:
+## Verification & Build
+Run a production frontend build to verify zero bundle errors:
 ```bash
-cd server
-npm test
+cd client
+npm run build
 ```
-Tests verify unauthenticated blocking (`401`), registration & password sanitization, login validation, full CRUD across all modules, strict cross-user `403 Forbidden` isolation, dashboard aggregation, and profile privacy filtering.
+All protected endpoints enforce `401 Unauthorized` for missing/invalid JWT tokens and `403 Forbidden` on cross-user access attempts.
